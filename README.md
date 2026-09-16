@@ -108,8 +108,3 @@ My background is in professional audio engineering and music.
 
 I'm also interested in embedded systems, electronics, Linux, sailing, cider making and developer tooling.
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=FredOrth&show_icons=true&hide_border=true&bg_color=16161e&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
-
-</div>
