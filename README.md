@@ -1,112 +1,53 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:16161e,45:24283b,100:7aa2f7&text=Frederik%20Orth%20Kølbel&fontColor=c0caf5&fontSize=46&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20Concurrency%20%E2%80%A2%20Audio&descAlignY=59&animation=fadeIn" width="100%" />
+# Frederik Orth Kølbel
 
-```text
-┌─ frederik@FredOrth ───────────────────────────────────────────┐
-│                                                              │
-│  Software engineer with a background in professional audio.  │
-│  I enjoy reliable systems, hard technical problems,          │
-│  elegant tooling and code that future-me will not hate.      │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+**Software Developer · Java · Backend · Concurrency**
+
+MSc Software Design from the **IT University of Copenhagen**
+with a background in professional audio engineering.
 
 </div>
 
-## `$ whoami`
+---
 
-```yaml
-name: Frederik Orth Kølbel
-location: Denmark
+## About me
 
-education:
-  degree: MSc Software Design
-  university: IT University of Copenhagen
+I mainly work in **Java** and I'm interested in backend development, concurrency, testing and software reliability.
 
-focus:
-  - Java and backend development
-  - Concurrent and distributed systems
-  - Testing and software reliability
-  - Linux, automation and developer tooling
-  - Embedded systems and real-time audio
+My MSc thesis focused on probabilistic concurrency testing for Java using **Java PathFinder**, and I'm currently expanding my practical backend experience with REST APIs, Spring and PostgreSQL.
 
-background:
-  - Professional audio engineer
-  - Teaching assistant in introductory programming
-  - Music producer and lifelong musician
-```
-
-## `$ cat current-focus.txt`
-
-```text
-[+] Building reliable software in Java
-[+] Exploring Spring Boot and backend architecture
-[+] Working with concurrency testing and Java PathFinder
-[+] Improving keyboard-driven development workflows
-[+] Learning more about embedded and real-time systems
-```
-
-## `$ ls ~/toolbox`
+Before moving into software, I worked professionally as an audio engineer. I've also taught introductory programming at ITU.
 
 <div align="center">
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,c,js,bash&theme=dark" />
-
-### Tools and platforms
-
-<img src="https://skillicons.dev/icons?i=spring,gradle,git,github,linux,postgres,docker,idea,neovim&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,js,bash,spring,gradle,git,linux,postgres,idea,neovim&theme=dark" />
 
 </div>
 
-## `$ cat research.md`
+---
 
-### Probabilistic concurrency testing for Java
-
-My MSc thesis explored probabilistic scheduling guarantees for concurrent Java programs using **Java PathFinder**.
-
-The project investigated how randomized schedulers can provide practical guarantees that every possible thread interleaving retains a non-zero probability of being explored.
-
-```java
-while (!allInterleavingsExplored()) {
-    chooseNextThread();
-    executeTransition();
-    observeBehaviour();
-}
-```
-
-Topics included:
-
-* Java concurrency
-* probabilistic scheduling
-* model checking
-* state-space exploration
-* randomized testing
-* software correctness
-
-## `$ git log --oneline --featured`
+## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛣️ Shortest Path Contraction Hierarchy
+### 🔎 REST Search Engine
 
-Efficient shortest-path queries using contraction hierarchies.
+A search engine exposed through a REST API, built as a practical Java backend project.
 
-`Java` `Graphs` `Algorithms`
+`Java` `REST` `Backend`
 
 </td>
+
 <td width="50%" valign="top">
 
-### 📊 HyperLogLog
+### 🧵 Probabilistic Concurrency Testing
 
-Probabilistic cardinality estimation using the HyperLogLog algorithm.
+MSc thesis work using Java PathFinder to investigate randomized scheduling and concurrency testing.
 
-`Java` `Probability` `Data Structures`
+`Java` `Concurrency` `JPF` `Testing`
 
 </td>
 </tr>
@@ -114,80 +55,61 @@ Probabilistic cardinality estimation using the HyperLogLog algorithm.
 <tr>
 <td width="50%" valign="top">
 
-### 🔀 Sorting Algorithms
+### 🛣️ Contraction Hierarchies
 
-Implementations and comparisons of classical sorting algorithms.
+Implementation of contraction hierarchies for efficient shortest-path queries in weighted graphs.
 
-`Java` `Algorithms` `Complexity`
+`Java` `Graphs` `Algorithms`
 
 </td>
+
 <td width="50%" valign="top">
 
-### ➕ Three/Four Sum Algorithms
+### 🔀 Sorting Algorithms
 
-Algorithmic approaches to the 3SUM and 4SUM problems.
+Implementations and comparisons of classical sorting algorithms with focus on complexity and performance.
 
-`Java` `Algorithms` `Performance`
+`Java` `Algorithms` `Complexity`
 
 </td>
 </tr>
 </table>
 
-## `$ neofetch --developer`
+---
+
+## MSc thesis
+
+### Probabilistic concurrency testing for Java
+
+My thesis explored probabilistic scheduling guarantees for concurrent Java programs using **Java PathFinder**.
+
+We developed and evaluated a scheduler designed so that every possible thread interleaving retains a non-zero probability of being explored, and compared its behaviour with conventional randomized scheduling approaches.
+
+The project combined:
+
+`Java` · `Concurrency` · `Model Checking` · `Randomized Testing` · `Software Correctness`
+
+---
+
+## Currently
 
 ```text
-                   fredorth@github
-                   ------------------------------
-   ███████╗        OS: macOS + Arch Linux
-   ██╔════╝        Editor: IntelliJ + IdeaVim
-   █████╗          Terminal: Ghostty
-   ██╔══╝          Shell: Bash/zshll
-   ██║             Keyboard: MoErgo Glove80
-   ╚═╝
-                   Main language: Java
-                   Interests: Concurrency, Linux,
-                              embedded systems,
-                              audio and automation
+Building a REST-based search engine
+Learning Spring Boot and PostgreSQL
+Refreshing algorithms and data structures
+Getting increasingly comfortable on a Glove80
 ```
 
-## `$ cat outside-code.txt`
+---
 
-```text
-🍎 Growing cider apples and making cider
-🎚️ Former professional audio engineer
-🎻 Musician and electronic music producer
-🔧 Interested in electronics and embedded systems
-🐧 Linux and keyboard-driven workflow enthusiast
-🧪 Fermentation enjoyer
-```
+## Beyond software
 
-## `$ github-stats --summary`
+My background is in professional audio engineering and music.
+
+I'm also interested in embedded systems, electronics, Linux, sailing, cider making and developer tooling.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FredOrth&show_icons=true&hide_border=true&bg_color=16161e&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FredOrth&layout=compact&hide_border=true&bg_color=16161e&title_color=7aa2f7&text_color=c0caf5" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FredOrth&bg_color=16161e&color=c0caf5&line=7aa2f7&point=bb9af7&area=true&hide_border=true" width="95%" />
-
-</div>
-
-## `$ fortune`
-
-> Build useful things. Understand how they work.
-> Leave the codebase better than you found it.
-
-<div align="center">
-
-```text
-────────────────────────── EOF ──────────────────────────
-```
-
-<img src="https://komarev.com/ghpvc/?username=FredOrth&style=flat-square&color=7aa2f7&label=PROFILE+VIEWS" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=FredOrth&show_icons=true&hide_border=true&bg_color=16161e&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
 
 </div>
